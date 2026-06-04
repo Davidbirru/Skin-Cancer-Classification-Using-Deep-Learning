@@ -259,23 +259,23 @@ Skin-Cancer-Classification-Using-Deep-Learning/
 
 ### CNN Confusion Matrix
 
-(![alt text](cnn_confusion_matrix.png))
+![CNN Confusion Matrix](screenshots/cnn_confusion_matrix.png)
 
 ### MobileNetV3 Confusion Matrix
 
-(![alt text](mobilenet_confusion_matrix.png))
+![MobileNetV3 Confusion Matrix](screenshots/mobilenet_confusion_matrix.png)
 
 ### CNN ROC Curve
 
-(![alt text](cnn_roc_curve.png))
+![CNN ROC Curve](screenshots/cnn_roc_curve.png)
 
 ### MobileNetV3 ROC Curve
 
-(![alt text](mobilenet_roc_curve.png))
+![MobileNetV3 ROC Curve](screenshots/mobilenet_roc_curve.png)
 
 ### Model Comparison
 
-(![alt text](model_comparison.png))
+![Model Comparison](screenshots/model_comparison.png)
 
 ---
 
