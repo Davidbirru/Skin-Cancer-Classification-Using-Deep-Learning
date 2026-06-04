@@ -1,0 +1,13 @@
+# Dataset
+data/
+
+# Models
+*.keras
+*.h5
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
